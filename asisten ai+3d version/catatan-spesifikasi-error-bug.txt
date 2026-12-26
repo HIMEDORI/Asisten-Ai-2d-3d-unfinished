@@ -1,1 +1,92 @@
-mmmm
+FILE INI MENGINFORMASIKAN:
+1-Spesifikasi 
+2-Tangal pembuatan
+3-Tujuan project
+4-Fitur project & cara kerja program
+5-Tingkatan kesulitan project
+6-Error & bug selama pengerjaan project
+
+
+
+======================================================================================================1_Spesifikasi yang digunakan saat membuat project ini
+developer: himedori/nanggala yudha kurnia sandi 24051204229 
+Device    : Acer Nitro V15 
+Prosesor  : Intel Core I5 Gen 13420H
+GPU       : NVIDIA GeForce RTX 2050 4GB
+RAM       : 8GB
+Internal  : 512GB
+
+For user spec device rekomendasi
+Device    :      Laptop Minimum          |     laptop rekomndasi        | PC minimum    | PC rekomendasi |
+Prosesor  : I3 Gen 9+ / Ryzen 3 3000+    | I5 Gen 11+ / Ryzen 5 4000+   | Ryzen 3 3000+ | Ryzen 5 4000+  |
+GPU       :  Intel UHD / Radeon Vega     |  Iris Xe / Radeon Graphics   |
+RAM       :          4/8GB               |            16GB              |      
+Internal  :          256GB               |            512GB             |
+
+
+dari developer:
+-Ram 8gb/16gb    =     cukup kalau hanya ingin mengoprasikan dan mencoba (tidak di anjurkan untuk mengubah atau memodifikasi) karna nanti error atau kekurangan                           Ram saat memodifikasi karna pengunaan ram cukup banyak tergantung modifikasi
+-prosesor        =     bagus di Intel Core (I5/I7 hingga ke atas) karna multi tasking lebih di utamakan, untuk spek I7 hingga lebih di rekomendasikan untuk user                          yang ingin memodifikasi sendiri dari animasi atau rigging, atau ide lainnya
+-Rtx             =     bagus di 3050/4050 bisa + atau lebih tinggi (karna dari developer mengunakan Rtx 2050 sempat mencoba banyak hal/modifikasi seperti voice                           changer offline, pembuatan animasi sendiri,  dan rendering yang sering crash) maka di rekomendasikan rtx 3050/4050 atau lebih atas kalau                           ingin memodifikasi sendiri
+-internal        =     256Gb sudah termasuk cukup karna file,code,aplikasi,animasi,bahan bahan.... tidak sampai 10gb, mungkin sekarang hanya 2gb kebawah
+                      (karna belum selesai projectnya)
+
+bisa di pakai untuk belajar pembuatan animasi/ belajar mengunakan blender... untuk instalasi aplikasi dari file-selesai akan ada tutorialnya 
+............
+
+======================================================================================================2_Tanggal pembuatan dan tujuan project
+Waktu pembuatan project : 14-5-2026 ( MEI )
+Inspirasi = melihat peluang karna ai yang semakin cangih dan banyaknya ide baru
+            di era modern ini membuat pilihan project ini sangat layak di buat
+            untuk asisten pribadi 
+            
+======================================================================================================3_Tujuan project
+Tujuan project = membuat asisten desktop berbasis kecerdasan buatan untuk membantu keseharian
+                 user dan teman bicara layaknya seperti teman virtual yang nyata
+                 (masih dalam pengembangan)
+                 
+======================================================================================================4_Fitur project & cara kerja program
+Fitur:
+-membuka aplikasi (youtube,google,chrome, dan lain lain) 
+  cara kerjanya yaitu: user mengatakan "buka youtube"  maka youtube akan otomatis terbuka
+  tanpa harus membuka manual
+
+-mencari/searching tanpa buka aplikasi (youtube,google,chrome,spotify dan lain lain) 
+  cara kerjanya yaitu: user mengatakan "cari di youtube" + apa yang di cari maka 
+  perintah system langsung mengarah ke aplikasi yang di tuju dan langsung mencari
+  apa yang di katakan oleh user
+
+-perintah pada aplikasi (youtube) aplikasi lain belum di tambahkan!
+  cara kerjanya yaitu: user mengatakan "putarvideo_1-100,play,pause,skip" ketika sudah di dalam aplikasi
+  dan sudah searching maka bisa di gunakan kata play video 1/ berapa untuk memutar video dari urutan
+  yang paling atas(1) hingga kebawah dan untuk play,pause,skip ketika video sudah di putar oleh perintah play video 
+
+-pembicaraan realtime (mengobrol,bertanya,bermain,dan lain lain sesuai keinginan user)
+ cara kerjanya user hanya mengrunning kode python yang sudah di sediakan (tetapi perlu menginstal beberapa library agar bisa berjalan),
+ ketika user sudah berbicara maka suara di konvert (speech-to-text) ke dalam sistem "speechrecognition", terus teks tersebut di kirim ke 
+ AI proccesing(LLM) mengunakan OpenAi dengan api key, setelah itu ai memperoses teks tersebut dan memberikan output jawaban lalu di kirim
+ ke "elevenLabs" mengunakan apikey untuk memproses (teks to speech), setelah hasil sudah ada maka "pygame" memutar audio playback dari
+ hasil eleven labs dan sistem memuat 2D/3D animasi dari blender + GooEngine yang sudah di buat, gerakan sudah di atur oleh Ai ketika 
+ Ai sudah memiliki hasil Output teks maka ai akan menentukan ekspresi/gerakan dari percakapan yang sudah ada lewat outputnya,
+ hasilnya karakter berbicara dan ekspresi sesuai dengan apa yang dia katakan secara realtime
+
+-fitur desktop vision (masih dalam tahapan setelah karakter)
+ melihat langsung desktop layar user, apa yang di kerjakan/di gunakan oleh user agar program bisa membantu dengan lebih akurat
+ (bisa di nonaktifkan/aktifkan)
+
+-fitur face emotion (masih dalam tahapan setelah karakter)
+ mengperkirakan kondisi user dengan kamera untuk memantau keadaan user seperti: mood, sedih, senang, biasa, marah, lain lain
+ untuk memperkuat pemerosesan teks ketika input dengan suara 
+
+ -fitur 
+  
+
+
+
+
+
+
+
+
+
+
